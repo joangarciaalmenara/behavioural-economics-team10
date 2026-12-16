@@ -1,0 +1,17 @@
+"treatment","profile","count","version","n","percent"
+"Self","CP → CP",0,"abstract",14,0
+"Other","CP → CP",0,"abstract",17,0
+"Self","EP → EP",10,"abstract",14,71.4285714285714
+"Other","EP → EP",12,"abstract",17,70.5882352941177
+"Self","EP → CP",2,"abstract",14,14.2857142857143
+"Other","EP → CP",3,"abstract",17,17.6470588235294
+"Self","CP → EP",2,"abstract",14,14.2857142857143
+"Other","CP → EP",2,"abstract",17,11.7647058823529
+"Self","CP → CP",2,"workplace",14,14.2857142857143
+"Other","CP → CP",4,"workplace",17,23.5294117647059
+"Self","EP → EP",4,"workplace",14,28.5714285714286
+"Other","EP → EP",9,"workplace",17,52.9411764705882
+"Self","EP → CP",2,"workplace",14,14.2857142857143
+"Other","EP → CP",3,"workplace",17,17.6470588235294
+"Self","CP → EP",6,"workplace",14,42.8571428571429
+"Other","CP → EP",1,"workplace",17,5.88235294117647
