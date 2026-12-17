@@ -6,7 +6,7 @@ Does a fee change cooperation differently when it protects the person who impose
 
 ## Experiment design
 
-Player A chooses whether to impose a fee on B's Exclusive Project (EP). Player B uses the strategy method to specify a choice between the Communal Project (CP) and EP for both possible decisions by A. Player C observes the scenarios and answers questions about appropriateness and expected behaviour. In **Self**, A benefits from imposing the fee. In **Other**, A pays a cost to protect C. B's monetary incentives are identical across treatments for a given scenario and fee condition.
+Player A chooses whether to impose a fee on B's Exclusive Project (EP). Player B uses the strategy method to specify a choice between the Communal Project (CP) and EP for both possible decisions by A. Player C does not choose a project or impose the fee. C rates the appropriateness of B choosing EP and predicts how often B players would choose it. In **Self**, A benefits from imposing the fee. In **Other**, A pays a cost to protect C. B's monetary incentives are identical across treatments for a given scenario and fee condition.
 
 Participants first completed the abstract game and then the workplace game, which used an Alderwick Logistics scenario and multiplied nominal payoffs by 7.5. Both games used hypothetical payoffs. The dataset contains 82 participant records across two classroom sessions, including 31 players B (14 Self and 17 Other).
 
@@ -34,6 +34,20 @@ The Self–Other crowding-out gap widened by 34.45 percentage points between ver
 
 The workplace story, payoff scale and fixed presentation order changed together. The design therefore cannot isolate their individual effects. With one classroom per treatment, classroom differences can also contribute to the observed treatment gaps. The sample and number of switches are small, and C's ratings do not directly measure B's beliefs or estimate B's sensitivity to norms.
 
+## From questionnaire to statistical contrast
+
+| Question | Unit and comparison | Method and location |
+| --- | --- | --- |
+| Does A choose the fee more often in Self? | One fee decision per A per version. A missing decision reduces the Other denominator to 13 in each version. | One-sided Fisher exact tests, with Holm adjustment over the two versions. Slide 9. |
+| H1 and H3a · Is crowding-out more common in Self? | One profile per B per version, based on the two conditional choices. Compare the proportion of CP → EP profiles in Self and Other within each version. | One-sided Fisher exact tests. Slides 11 and 14. The appendix also provides a logistic model and a global exact test of the abstract profile distribution. |
+| H2 and H3b · Do C’s responses to the fee differ by treatment? | Calculate the fee-minus-no-fee change for each C with both answers, then compare the changes across treatments in the same version. | Two-sided Mann–Whitney tests, with Holm adjustment across the three measures within each version. Slides 13 and 15. |
+| H3c · Does the Self–Other difference in crowding-out change across versions? | For each B, subtract abstract crowded-out status from workplace crowded-out status. Compare these paired changes across treatments. | Exact permutation test under individual exchangeability. Slide 16. |
+| Appendix · Does cooperation change across versions? | For each treatment and fee condition, count the same B players switching EP → CP and CP → EP from abstract to workplace. | Exact paired tests, with Holm adjustment over four comparisons. Slide 36. |
+
+The C questionnaire is organised in pairs. C1–C2 record C’s own EP appropriateness ratings. C3–C4 record C’s beliefs about how others rate EP’s appropriateness. C5–C6 record the expected percentage of B players choosing EP. Within each pair, the first item is for a fee and the second for no fee. Since disapproval is 6 minus appropriateness, its fee-minus-no-fee change is C2 − C1 for the personal score and C4 − C3 for the perceived injunctive score. Likewise, the change in expected CP is C6 − C5 in percentage points.
+
+The abstract injunctive contrast has an unadjusted p-value of .027 and a Holm-adjusted p-value of .081. The Self/no-fee cooperation comparison across versions moves from 14.3% to 57.1% (six switches to CP and zero in the opposite direction), with unadjusted p = .031 and Holm-adjusted p = .125. The adjusted values are the ones used for the corresponding families of tests in the final slides.
+
 ## Materials and replication
 
 | Resource | Files |
@@ -53,6 +67,14 @@ diff analysis/Team10_R_Results.txt reproduced-results.txt
 ```
 
 The script covers A's fee choices, B's crowding-out and cooperation profiles, C's three response measures, paired comparisons, the final questionnaire, an exploratory logistic model and subgroup analyses. Sample sizes vary by analysis because some responses are missing.
+
+## File versions and scope
+
+- The PowerPoint, workbook, chart data and saved R output come from the final `Team10_Entrega` archive. The R script comes from the same archive with a local-path fix for folders containing spaces.
+- The 41-page PDF is the final presentation export. The seven-page instructions are the corrected classroom handout, including the procedure and the Self and Other sheets. The separate procedure note records how the Self session was run.
+- The two MP4s are the available treatment-specific instruction copies. The filenames were standardised to make the treatment obvious.
+- The standalone H2 and workplace cooperation tables report unadjusted p-values. The final slides and R output also show the Holm-adjusted values.
+- The model comparison is a follow-up to the classroom presentation. The repository is private and includes the participant-level workbook and CSV.
 
 ## Reference
 
